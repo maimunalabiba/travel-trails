@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Trails | Sri Lanka</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome for WhatsApp icon -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <img
+            src="images/travel-trails-logo.png"
+            alt="Travel Trails logo"
+            class="site-logo"
+        >
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="destinations.html">
+                Destinations
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- =========================
+             HERO SLIDESHOW
+        ========================== -->
+
+        <section class="hero">
+
+            <div class="hero-slideshow">
+
+                <img
+                    src="images/sri-lanka-hero.JPG"
+                    class="slide active"
+                    alt="Sri Lanka landscape"
+                >
+
+                <img
+                    src="images/ella.JPG"
+                    class="slide"
+                    alt="Ella, Sri Lanka"
+                >
+
+                <img
+                    src="images/sigiriya2.JPG"
+                    class="slide"
+                    alt="Sigiriya, Sri Lanka"
+                >
+
+                <img
+                    src="images/nuwara-eliya.JPG"
+                    class="slide"
+                    alt="Nuwara Eliya, Sri Lanka"
+                >
+
+            </div>
+
+
+            <!-- SLIDESHOW DOTS -->
+
+            <div class="slide-dots">
+
+                <span
+                    class="dot active"
+                    onclick="showSlide(0)">
+                </span>
+
+                <span
+                    class="dot"
+                    onclick="showSlide(1)">
+                </span>
+
+                <span
+                    class="dot"
+                    onclick="showSlide(2)">
+                </span>
+
+                <span
+                    class="dot"
+                    onclick="showSlide(3)">
+                </span>
+
+            </div>
+
+
+            <!-- HERO CONTENT -->
+
+            <div class="hero-content">
+
+                <h2>
+                    Discover the Beauty of Sri Lanka
+                </h2>
+
+                <p>
+                    Explore breathtaking destinations, rich culture,
+                    beautiful beaches and unforgettable experiences.
+                </p>
+
+                <a href="destinations.html">
+                    Explore Destinations
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             DESTINATIONS
+        ========================== -->
+
+        <section class="destinations">
+
+            <h2>
+                Explore Sri Lanka
+            </h2>
+
+
+            <div class="destination-container">
+
+
+                <!-- ELLA -->
+
+                <div class="destination-card">
+
+                    <img
+                        src="images/ella.JPG"
+                        alt="Ella, Sri Lanka"
+                    >
+
+                    <h3>
+                        Ella
+                    </h3>
+
+                    <p>
+                        Discover breathtaking mountains,
+                        tea plantations and scenic train journeys.
+                    </p>
+
+                    <a href="ella.html">
+                        Explore
+                    </a>
+
+                </div>
+
+
+
+                <!-- SIGIRIYA -->
+
+                <div class="destination-card">
+
+                    <img
+                        src="images/sigiriya.JPG"
+                        alt="Sigiriya, Sri Lanka"
+                    >
+
+                    <h3>
+                        Sigiriya
+                    </h3>
+
+                    <p>
+                        Explore the ancient rock fortress and
+                        the fascinating history of Sri Lanka.
+                    </p>
+
+                    <a href="sigiriya.html">
+                        Explore
+                    </a>
+
+                </div>
+
+
+
+                <!-- GALLE -->
+
+                <div class="destination-card">
+
+                    <img
+                        src="images/galle.JPG"
+                        alt="Galle, Sri Lanka"
+                    >
+
+                    <h3>
+                        Galle
+                    </h3>
+
+                    <p>
+                        Experience the historic Galle Fort
+                        and the beautiful southern coastline.
+                    </p>
+
+                    <a href="galle.html">
+                        Explore
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             BOOK YOUR TRIP
+        ========================== -->
+
+        <section class="booking" id="booking">
+
+            <div class="booking-container">
+
+
+                <div class="booking-text">
+
+                    <h2>
+                        Book Your Trip
+                    </h2>
+
+                    <p>
+                        Ready to explore Sri Lanka? Tell us a little
+                        about your trip and start planning your journey.
+                    </p>
+
+                </div>
+
+
+
+                <form
+                    class="booking-form"
+                    action="https://api.web3forms.com/submit"
+                    method="POST"
+                >
+
+
+                    <input
+                        type="hidden"
+                        name="access_key"
+                        value="2c71d219-2541-4f13-8700-e2879fcfc269"
+                    >
+
+                    <input
+                        type="hidden"
+                        name="subject"
+                        value="New Travel Trails Booking Request"
+                    >
+
+                    <input
+                        type="hidden"
+                        name="from_name"
+                        value="Travel Trails Website"
+                    >
+
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Your name"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Your email"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="destination">
+                            Destination
+                        </label>
+
+                        <select
+                            id="destination"
+                            name="destination"
+                            required
+                        >
+
+                            <option value="">
+                                Select a destination
+                            </option>
+
+                            <option value="Ella">
+                                Ella
+                            </option>
+
+                            <option value="Sigiriya">
+                                Sigiriya
+                            </option>
+
+                            <option value="Galle">
+                                Galle
+                            </option>
+
+                            <option value="Mirissa">
+                                Mirissa
+                            </option>
+
+                            <option value="Nuwara Eliya">
+                                Nuwara Eliya
+                            </option>
+
+                            <option value="Yala">
+                                Yala
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="travellers">
+                            Number of Travellers
+                        </label>
+
+                        <input
+                            type="number"
+                            id="travellers"
+                            name="travellers"
+                            min="1"
+                            placeholder="Number of travellers"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="date">
+                            Preferred Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="duration">
+                            Trip Duration
+                        </label>
+
+                        <select
+                            id="duration"
+                            name="duration"
+                            required
+                        >
+
+                            <option value="">
+                                Select duration
+                            </option>
+
+                            <option value="1-3 days">
+                                1–3 days
+                            </option>
+
+                            <option value="4-7 days">
+                                4–7 days
+                            </option>
+
+                            <option value="8-14 days">
+                                8–14 days
+                            </option>
+
+                            <option value="15+ days">
+                                15+ days
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="form-group">
+
+                        <label for="trip-message">
+                            Additional Information
+                        </label>
+
+                        <textarea
+                            id="trip-message"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us about your trip..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        style="display:none;"
+                    >
+
+
+                    <button type="submit">
+                        Book Your Trip
+                    </button>
+
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             FAQ
+        ========================== -->
+
+        <section class="faq" id="faq">
+
+            <div class="faq-container">
+
+                <h2>
+                    Frequently Asked Questions
+                </h2>
+
+                <p class="faq-intro">
+                    Have questions about travelling through Sri Lanka?
+                    Find some helpful answers below.
+                </p>
+
+
+
+                <details>
+
+                    <summary>
+                        What are the best places to visit in Sri Lanka?
+                    </summary>
+
+                    <p>
+                        Sri Lanka has many beautiful destinations,
+                        including Ella, Sigiriya, Galle, Mirissa,
+                        Nuwara Eliya and Yala. Each destination offers
+                        a different experience, from mountains and
+                        wildlife to beaches and historic sites.
+                    </p>
+
+                </details>
+
+
+
+                <details>
+
+                    <summary>
+                        What is the best time to visit Sri Lanka?
+                    </summary>
+
+                    <p>
+                        Sri Lanka can be visited throughout the year.
+                        However, the best time depends on the region
+                        you plan to explore and the type of experience
+                        you are looking for.
+                    </p>
+
+                </details>
+
+
+
+                <details>
+
+                    <summary>
+                        How many days do I need to explore Sri Lanka?
+                    </summary>
+
+                    <p>
+                        A trip of around one to two weeks can give you
+                        enough time to experience several of Sri Lanka's
+                        major destinations without rushing.
+                    </p>
+
+                </details>
+
+
+
+                <details>
+
+                    <summary>
+                        Is Sri Lanka suitable for first-time travellers?
+                    </summary>
+
+                    <p>
+                        Yes. Sri Lanka offers a wide range of experiences
+                        and destinations, making it suitable for both
+                        first-time visitors and experienced travellers.
+                    </p>
+
+                </details>
+
+
+
+                <details>
+
+                    <summary>
+                        Can I customise my trip?
+                    </summary>
+
+                    <p>
+                        Yes. Travel plans can be adapted according to
+                        your interests, available time and preferred
+                        destinations.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- FOOTER BRAND -->
+
+            <div class="footer-brand">
+
+                <img
+                    src="images/travel-trails-logo2.png"
+                    alt="Travel Trails logo"
+                    class="footer-logo"
+                >
+
+                <p>
+                    Discover Sri Lanka through unforgettable
+                    destinations, culture and experiences.
+                </p>
+
+            </div>
+
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-links">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="destinations.html">
+                    Destinations
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="#booking">
+                    Book Your Trip
+                </a>
+
+                <a href="#faq">
+                    FAQ
+                </a>
+
+            </div>
+
+
+
+            <!-- LEGAL -->
+
+            <div class="footer-legal">
+
+                <h3>
+                    Legal
+                </h3>
+
+
+                <!-- PRIVACY -->
+
+                <div class="footer-legal-item">
+
+                    <button type="button">
+                        Privacy Policy
+                    </button>
+
+                    <div class="legal-popup">
+
+                        <p>
+                            Travel Trails respects your privacy.
+                            Any personal information provided through
+                            this website, such as your name or email
+                            address, is used only to respond to enquiries
+                            and assist with travel planning. We do not
+                            sell or share your personal information for
+                            unrelated marketing purposes.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TERMS -->
+
+                <div class="footer-legal-item">
+
+                    <button type="button">
+                        Terms & Conditions
+                    </button>
+
+                    <div class="legal-popup">
+
+                        <p>
+                            By using the Travel Trails website, you agree
+                            to use the website responsibly and for lawful
+                            purposes. The information provided is for
+                            general travel planning purposes and may
+                            change over time. Travel Trails does not
+                            guarantee the availability, prices or
+                            accuracy of third-party services.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- COOKIE POLICY -->
+
+                <div class="footer-legal-item">
+
+                    <button type="button">
+                        Cookie Policy
+                    </button>
+
+                    <div class="legal-popup">
+
+                        <p>
+                            Travel Trails may use cookies or similar
+                            technologies to improve your browsing
+                            experience and understand how visitors use
+                            the website. You can manage or disable
+                            cookies through your browser settings.
+                            Disabling cookies may affect some website
+                            features.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="footer-year"></span>
+                Travel Trails. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================
+         WHATSAPP BUTTON
+    ========================== -->
+
+    <a
+        href="https://wa.me/351963048111"
+        class="whatsapp-button"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Travel Trails on WhatsApp"
+    >
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+
+    <!-- =========================
+         COOKIE POPUP
+    ========================== -->
+
+    <div
+        class="cookie-popup"
+        id="cookiePopup"
+    >
+
+        <div class="cookie-content">
+
+            <h3>
+                🍪 Cookies
+            </h3>
+
+            <p>
+                We use cookies to improve your browsing experience
+                and understand how visitors use our website.
+            </p>
+
+
+            <div class="cookie-buttons">
+
+                <button
+                    type="button"
+                    id="acceptCookies"
+                >
+                    Accept
+                </button>
+
+                <button
+                    type="button"
+                    id="declineCookies"
+                >
+                    Decline
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+
+        /* =========================
+           SLIDESHOW
+        ========================== */
+
+        const slides =
+            document.querySelectorAll(".slide");
+
+        const dots =
+            document.querySelectorAll(".dot");
+
+        let currentSlide = 0;
+
+
+        function showSlide(index) {
+
+            slides[currentSlide]
+                .classList.remove("active");
+
+            dots[currentSlide]
+                .classList.remove("active");
+
+
+            currentSlide = index;
+
+
+            slides[currentSlide]
+                .classList.add("active");
+
+            dots[currentSlide]
+                .classList.add("active");
+
+        }
+
+
+        function showNextSlide() {
+
+            let nextSlide =
+                (currentSlide + 1) % slides.length;
+
+            showSlide(nextSlide);
+
+        }
+
+
+        setInterval(showNextSlide, 4000);
+
+
+
+        /* =========================
+           FOOTER YEAR
+        ========================== */
+
+        document.getElementById("footer-year").textContent =
+            new Date().getFullYear();
+
+
+
+        /* =========================
+           LEGAL POPUPS
+        ========================== */
+
+        const legalButtons =
+            document.querySelectorAll(
+                ".footer-legal-item button"
+            );
+
+
+        legalButtons.forEach(function(button) {
+
+            button.addEventListener("click", function() {
+
+                const currentItem =
+                    button.parentElement;
+
+
+                document
+                    .querySelectorAll(".footer-legal-item")
+                    .forEach(function(item) {
+
+                        if (item !== currentItem) {
+
+                            item.classList.remove("active");
+
+                        }
+
+                    });
+
+
+                currentItem.classList.toggle("active");
+
+            });
+
+        });
+
+
+
+        /* =========================
+           COOKIE POPUP
+        ========================== */
+
+        const cookiePopup =
+            document.getElementById("cookiePopup");
+
+        const acceptCookies =
+            document.getElementById("acceptCookies");
+
+        const declineCookies =
+            document.getElementById("declineCookies");
+
+
+        if (!localStorage.getItem("cookieChoice")) {
+
+            cookiePopup.classList.add("show");
+
+        }
+
+
+        acceptCookies.addEventListener(
+            "click",
+            function() {
+
+                localStorage.setItem(
+                    "cookieChoice",
+                    "accepted"
+                );
+
+                cookiePopup.classList.remove("show");
+
+            }
+        );
+
+
+        declineCookies.addEventListener(
+            "click",
+            function() {
+
+                localStorage.setItem(
+                    "cookieChoice",
+                    "declined"
+                );
+
+                cookiePopup.classList.remove("show");
+
+            }
+        );
+
+
+    </script>
+
+
+</body>
+
+</html>
