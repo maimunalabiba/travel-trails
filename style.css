@@ -1,7 +1,3 @@
-/* =========================
-   GOOGLE FONTS
-========================= */
-
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
 
 
@@ -60,11 +56,6 @@ h4 {
 
     font-family: 'Playfair Display', serif;
 
-}
-
-
-img {
-    max-width: 100%;
 }
 
 
@@ -127,8 +118,6 @@ nav a {
 
     color: var(--deep-green);
 
-    font-family: 'Poppins', sans-serif;
-
     font-size: 15px;
 
     font-weight: 500;
@@ -174,9 +163,7 @@ nav a:hover {
 
     position: absolute;
 
-    top: 0;
-
-    left: 0;
+    inset: 0;
 
     width: 100%;
 
@@ -191,9 +178,7 @@ nav a:hover {
 
     position: absolute;
 
-    top: 0;
-
-    left: 0;
+    inset: 0;
 
     width: 100%;
 
@@ -209,9 +194,7 @@ nav a:hover {
 
 
 .slide.active {
-
     opacity: 1;
-
 }
 
 
@@ -221,13 +204,7 @@ nav a:hover {
 
     position: absolute;
 
-    top: 0;
-
-    left: 0;
-
-    width: 100%;
-
-    height: 100%;
+    inset: 0;
 
     background: rgba(0, 0, 0, 0.25);
 
@@ -253,13 +230,9 @@ nav a:hover {
 
 .hero h2 {
 
-    font-family: 'Playfair Display', serif;
-
     font-size: 56px;
 
-    margin-top: 0;
-
-    margin-bottom: 20px;
+    margin: 0 0 20px;
 
 }
 
@@ -274,10 +247,6 @@ nav a:hover {
 
 }
 
-
-/* =========================
-   HERO BUTTON
-========================= */
 
 .hero a {
 
@@ -295,9 +264,7 @@ nav a:hover {
 
     font-size: 17px;
 
-    transition:
-        background-color 0.3s ease,
-        transform 0.3s ease;
+    transition: 0.3s ease;
 
 }
 
@@ -327,13 +294,7 @@ nav a:hover {
 
     display: flex;
 
-    justify-content: center;
-
-    align-items: center;
-
     gap: 18px;
-
-    width: auto;
 
     z-index: 10;
 
@@ -341,8 +302,6 @@ nav a:hover {
 
 
 .dot {
-
-    display: block;
 
     width: 11px;
 
@@ -358,7 +317,7 @@ nav a:hover {
 
     border: 1px solid white;
 
-    transition: all 0.3s ease;
+    transition: 0.3s ease;
 
 }
 
@@ -393,9 +352,7 @@ nav a:hover {
 
     color: var(--deep-green);
 
-    margin-top: 0;
-
-    margin-bottom: 40px;
+    margin: 0 0 40px;
 
 }
 
@@ -415,10 +372,6 @@ nav a:hover {
 }
 
 
-/* =========================
-   DESTINATION CARDS
-========================= */
-
 .destination-card {
 
     background-color: var(--cream);
@@ -432,9 +385,7 @@ nav a:hover {
 
     text-align: left;
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+    transition: 0.3s ease;
 
 }
 
@@ -500,9 +451,7 @@ nav a:hover {
 
     border-radius: 6px;
 
-    transition:
-        background-color 0.3s ease,
-        transform 0.3s ease;
+    transition: 0.3s ease;
 
 }
 
@@ -510,8 +459,6 @@ nav a:hover {
 .destination-card a:hover {
 
     background-color: var(--sage-green);
-
-    transform: translateY(-2px);
 
 }
 
@@ -550,7 +497,7 @@ nav a:hover {
 
 
 /* =========================
-   DESTINATION DETAIL PAGE
+   DESTINATION DETAIL
 ========================= */
 
 .destination-detail {
@@ -615,8 +562,6 @@ nav a:hover {
 
     text-align: left;
 
-    margin-bottom: 15px;
-
 }
 
 
@@ -662,7 +607,7 @@ nav a:hover {
 
 
 /* =========================
-   ABOUT PAGE
+   ABOUT
 ========================= */
 
 .about-page {
@@ -683,8 +628,6 @@ nav a:hover {
     font-size: 42px;
 
     color: var(--deep-green);
-
-    margin-bottom: 25px;
 
 }
 
@@ -709,8 +652,6 @@ nav a:hover {
     color: var(--deep-green);
 
     margin-top: 60px;
-
-    margin-bottom: 35px;
 
 }
 
@@ -747,10 +688,6 @@ nav a:hover {
 
     color: var(--deep-green);
 
-    margin-top: 0;
-
-    margin-bottom: 10px;
-
 }
 
 
@@ -763,34 +700,8 @@ nav a:hover {
 }
 
 
-.about-button {
-
-    display: inline-block;
-
-    margin-top: 40px;
-
-    padding: 13px 25px;
-
-    background-color: var(--deep-green);
-
-    color: white;
-
-    text-decoration: none;
-
-    border-radius: 7px;
-
-}
-
-
-.about-button:hover {
-
-    background-color: var(--sage-green);
-
-}
-
-
 /* =========================
-   BOOK YOUR TRIP
+   BOOKING
 ========================= */
 
 .booking {
@@ -826,10 +737,6 @@ nav a:hover {
 
     color: var(--deep-green);
 
-    margin-top: 0;
-
-    margin-bottom: 15px;
-
 }
 
 
@@ -861,10 +768,6 @@ nav a:hover {
 
 }
 
-
-/* =========================
-   FORM ELEMENTS
-========================= */
 
 .form-group {
 
@@ -919,9 +822,6 @@ nav a:hover {
 
     border-color: var(--sage-green);
 
-    box-shadow:
-        0 0 0 2px rgba(120, 152, 120, 0.12);
-
 }
 
 
@@ -933,8 +833,6 @@ nav a:hover {
 
 
 .booking-form button {
-
-    display: block;
 
     border: none;
 
@@ -952,9 +850,7 @@ nav a:hover {
 
     cursor: pointer;
 
-    transition:
-        background-color 0.3s ease,
-        transform 0.3s ease;
+    transition: 0.3s ease;
 
 }
 
@@ -962,8 +858,6 @@ nav a:hover {
 .booking-form button:hover {
 
     background-color: var(--sage-green);
-
-    transform: translateY(-2px);
 
 }
 
@@ -998,10 +892,6 @@ nav a:hover {
 
     color: var(--deep-green);
 
-    margin-top: 0;
-
-    margin-bottom: 15px;
-
 }
 
 
@@ -1034,8 +924,6 @@ nav a:hover {
 .faq summary {
 
     padding: 20px 25px;
-
-    font-family: 'Poppins', sans-serif;
 
     font-size: 17px;
 
@@ -1075,8 +963,6 @@ nav a:hover {
 
     font-size: 25px;
 
-    color: var(--deep-green);
-
 }
 
 
@@ -1100,9 +986,9 @@ nav a:hover {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* ==================================================
+   FOOTER — FOUR COLUMNS
+================================================== */
 
 .site-footer {
 
@@ -1117,17 +1003,45 @@ nav a:hover {
 
 .footer-container {
 
-    max-width: 900px;
+    max-width: 1050px;
 
     margin: 0 auto;
 
     display: grid;
 
-    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-columns:
+        1.3fr
+        1fr
+        1fr
+        1fr;
 
     gap: 35px;
 
     align-items: start;
+
+}
+
+
+/* =========================
+   FOOTER COLUMNS
+========================= */
+
+.footer-column {
+
+    min-width: 0;
+
+}
+
+
+.footer-column h3 {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 18px;
+
+    margin: 0 0 12px;
+
+    color: white;
 
 }
 
@@ -1138,49 +1052,33 @@ nav a:hover {
 
 .footer-brand {
 
-    max-width: 280px;
+    max-width: 260px;
 
 }
 
 
 .footer-logo {
 
-    width: 65px;
+    width: 55px;
 
     height: auto;
 
-    margin-bottom: 8px;
+    display: block;
+
+    margin-bottom: 7px;
 
 }
 
 
 .footer-brand p {
 
-    font-size: 12px;
+    font-size: 11px;
 
     line-height: 1.6;
 
     margin: 0;
 
-    color: rgba(255, 255, 255, 0.85);
-
-}
-
-
-/* =========================
-   FOOTER HEADINGS
-========================= */
-
-.footer-links h3,
-.footer-legal h3 {
-
-    font-family: 'Playfair Display', serif;
-
-    font-size: 18px;
-
-    margin: 0 0 12px;
-
-    color: white;
+    color: rgba(255, 255, 255, 0.82);
 
 }
 
@@ -1202,7 +1100,7 @@ nav a:hover {
 
 .footer-links a {
 
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.82);
 
     text-decoration: none;
 
@@ -1223,7 +1121,7 @@ nav a:hover {
 
 
 /* =========================
-   FOOTER LEGAL
+   LEGAL COLUMN
 ========================= */
 
 .footer-legal {
@@ -1252,7 +1150,7 @@ nav a:hover {
 
     padding: 0;
 
-    color: rgba(255, 255, 255, 0.85);
+    color: rgba(255, 255, 255, 0.82);
 
     font-family: 'Poppins', sans-serif;
 
@@ -1273,7 +1171,7 @@ nav a:hover {
 
 
 /* =========================
-   LEGAL FLOATING BUBBLE
+   FLOATING LEGAL BUBBLES
 ========================= */
 
 .legal-popup {
@@ -1284,7 +1182,7 @@ nav a:hover {
 
     left: 0;
 
-    width: 270px;
+    width: 275px;
 
     background-color: var(--cream);
 
@@ -1301,7 +1199,9 @@ nav a:hover {
 
     visibility: hidden;
 
-    transform: translateY(10px) scale(0.97);
+    transform:
+        translateY(10px)
+        scale(0.97);
 
     transition:
         opacity 0.25s ease,
@@ -1309,9 +1209,6 @@ nav a:hover {
         visibility 0.25s ease;
 
     z-index: 100;
-
-
-    /* Keeps the bubble above the title */
 
 }
 
@@ -1354,7 +1251,9 @@ nav a:hover {
 
     visibility: visible;
 
-    transform: translateY(0) scale(1);
+    transform:
+        translateY(0)
+        scale(1);
 
 }
 
@@ -1365,13 +1264,14 @@ nav a:hover {
 
 .footer-bottom {
 
-    max-width: 900px;
+    max-width: 1050px;
 
     margin: 25px auto 0;
 
     padding: 15px 0;
 
-    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    border-top:
+        1px solid rgba(255, 255, 255, 0.18);
 
     text-align: center;
 
@@ -1508,8 +1408,6 @@ nav a:hover {
 
     color: var(--deep-green);
 
-    font-family: 'Playfair Display', serif;
-
     font-size: 20px;
 
 }
@@ -1522,8 +1420,6 @@ nav a:hover {
     font-size: 12px;
 
     line-height: 1.6;
-
-    color: var(--dark-text);
 
 }
 
@@ -1551,10 +1447,6 @@ nav a:hover {
 
     cursor: pointer;
 
-    transition:
-        background-color 0.3s ease,
-        transform 0.3s ease;
-
 }
 
 
@@ -1570,8 +1462,6 @@ nav a:hover {
 #acceptCookies:hover {
 
     background-color: var(--sage-green);
-
-    transform: translateY(-1px);
 
 }
 
@@ -1589,8 +1479,6 @@ nav a:hover {
 
     background-color: #d8cfbe;
 
-    transform: translateY(-1px);
-
 }
 
 
@@ -1600,8 +1488,6 @@ nav a:hover {
 
 @media (max-width: 768px) {
 
-
-    /* HEADER */
 
     header {
 
@@ -1635,8 +1521,6 @@ nav a:hover {
     }
 
 
-    /* HERO */
-
     .hero {
 
         min-height: 500px;
@@ -1657,8 +1541,6 @@ nav a:hover {
 
     }
 
-
-    /* DESTINATIONS */
 
     .destination-container {
 
@@ -1681,8 +1563,6 @@ nav a:hover {
     }
 
 
-    /* ABOUT */
-
     .about-features {
 
         grid-template-columns: 1fr;
@@ -1696,8 +1576,6 @@ nav a:hover {
 
     }
 
-
-    /* BOOKING */
 
     .booking {
 
@@ -1720,8 +1598,6 @@ nav a:hover {
     }
 
 
-    /* FAQ */
-
     .faq {
 
         padding: 50px 25px;
@@ -1736,14 +1612,8 @@ nav a:hover {
     }
 
 
-    /* FOOTER */
-
-    .site-footer {
-
-        padding: 30px 20px 0;
-
-    }
-
+    /* FOUR FOOTER COLUMNS
+       BECOME TWO COLUMNS */
 
     .footer-container {
 
@@ -1756,14 +1626,17 @@ nav a:hover {
 
     .footer-brand {
 
-        grid-column: 1 / -1;
-
         max-width: 100%;
 
     }
 
 
-    /* LEGAL BUBBLE */
+    .site-footer {
+
+        padding: 30px 20px 0;
+
+    }
+
 
     .legal-popup {
 
@@ -1773,8 +1646,6 @@ nav a:hover {
 
     }
 
-
-    /* WHATSAPP */
 
     .whatsapp-button {
 
@@ -1795,8 +1666,6 @@ nav a:hover {
 
     }
 
-
-    /* COOKIE */
 
     .cookie-popup {
 
@@ -1840,21 +1709,6 @@ nav a:hover {
     .footer-container {
 
         grid-template-columns: 1fr;
-
-    }
-
-
-    .footer-brand {
-
-        grid-column: auto;
-
-    }
-
-
-    .footer-links,
-    .footer-legal {
-
-        width: 100%;
 
     }
 
