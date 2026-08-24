@@ -1,29 +1,57 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>About | Travel Trails</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
 </head>
+
 
 <body>
 
+
+    <!-- HEADER -->
+
     <header>
 
-        <img
-            src="images/travel-trails-logo.png"
-            alt="Travel Trails logo"
-            class="site-logo"
-        >
+        <a href="index.html">
+
+            <img
+                src="images/travel-trails-logo.png"
+                alt="Travel Trails logo"
+                class="site-logo"
+            >
+
+        </a>
+
 
         <nav>
+
             <a href="index.html">Home</a>
+
             <a href="destinations.html">Destinations</a>
+
             <a href="about.html">About</a>
+
         </nav>
 
     </header>
 
+
+
+    <!-- MAIN -->
 
     <main>
 
@@ -65,7 +93,7 @@
 
                 <div class="about-feature">
 
-                    <h4>🏛️ Culture & History</h4>
+                    <h4>🏛️ Culture &amp; History</h4>
 
                     <p>
                         Explore ancient landmarks, historic cities
@@ -101,14 +129,268 @@
 
             </div>
 
-
-            <a href="index.html" class="about-button">
-                Home
-            </a>
-
         </section>
 
     </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column footer-about">
+
+                <img
+                    src="images/travel-trails-logo2.png"
+                    alt="Travel Trails"
+                    class="footer-logo"
+                >
+
+                <p>
+                    Discover Sri Lanka through unforgettable
+                    destinations, culture and experiences.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="index.html">Home</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="about.html">About</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Plan Your Trip</h4>
+
+                <a href="index.html#booking">
+                    Book Your Trip
+                </a>
+
+                <a
+                    href="https://wa.me/351963048111"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    WhatsApp
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Legal</h4>
+
+                <a
+                    href="#"
+                    onclick="openLegal('privacyPopup'); return false;"
+                >
+                    Privacy Policy
+                </a>
+
+                <a href="terms.html">
+                    Terms &amp; Conditions
+                </a>
+
+                <a
+                    href="#"
+                    onclick="openLegal('cookiePopup'); return false;"
+                >
+                    Cookie Policy
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy;
+                <span class="currentYear"></span>
+                Travel Trails.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- PRIVACY POPUP -->
+
+    <div
+        class="legal-overlay"
+        id="privacyPopup"
+        onclick="closeLegalOutside(event, 'privacyPopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('privacyPopup')"
+                aria-label="Close Privacy Policy"
+            >
+                &times;
+            </button>
+
+            <h3>Privacy Policy</h3>
+
+            <p>
+                Travel Trails respects your privacy. Any personal
+                information provided through this website, such as
+                your name or email address, is used only to respond
+                to enquiries and assist with travel planning.
+            </p>
+
+            <p>
+                We do not sell or share your personal information
+                for unrelated marketing purposes.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- COOKIE POPUP -->
+
+    <div
+        class="legal-overlay"
+        id="cookiePopup"
+        onclick="closeLegalOutside(event, 'cookiePopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('cookiePopup')"
+                aria-label="Close Cookie Policy"
+            >
+                &times;
+            </button>
+
+            <h3>Cookie Policy</h3>
+
+            <p>
+                Travel Trails may use cookies or similar technologies
+                to improve your browsing experience and understand
+                how visitors use the website.
+            </p>
+
+            <p>
+                You can manage or disable cookies through your browser
+                settings. Disabling cookies may affect some website
+                features.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- WHATSAPP -->
+
+    <a
+        href="https://wa.me/351963048111"
+        class="whatsapp-button"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Travel Trails on WhatsApp"
+    >
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+
+    <script>
+
+        document.querySelectorAll(".currentYear")
+            .forEach(function(year) {
+
+                year.textContent =
+                    new Date().getFullYear();
+
+            });
+
+
+        function openLegal(id) {
+
+            document
+                .getElementById(id)
+                .classList.add("active");
+
+            document.body.classList.add("popup-open");
+
+        }
+
+
+        function closeLegal(id) {
+
+            document
+                .getElementById(id)
+                .classList.remove("active");
+
+            document.body.classList.remove("popup-open");
+
+        }
+
+
+        function closeLegalOutside(event, id) {
+
+            if (event.target.id === id) {
+
+                closeLegal(id);
+
+            }
+
+        }
+
+
+        document.addEventListener(
+            "keydown",
+            function(event) {
+
+                if (event.key === "Escape") {
+
+                    const popup =
+                        document.querySelector(
+                            ".legal-overlay.active"
+                        );
+
+                    if (popup) {
+
+                        closeLegal(popup.id);
+
+                    }
+
+                }
+
+            }
+        );
+
+    </script>
+
 
 </body>
 

@@ -11,7 +11,7 @@
 
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- Font Awesome for WhatsApp icon -->
+    <!-- Font Awesome -->
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -29,11 +29,16 @@
 
     <header>
 
-        <img
-            src="images/travel-trails-logo.png"
-            alt="Travel Trails logo"
-            class="site-logo"
-        >
+        <a href="index.html">
+
+            <img
+                src="images/travel-trails-logo.png"
+                alt="Travel Trails logo"
+                class="site-logo"
+            >
+
+        </a>
+
 
         <nav>
 
@@ -93,23 +98,23 @@
 
                 <span
                     class="dot active"
-                    onclick="showSlide(0)">
-                </span>
+                    onclick="showSlide(0)"
+                ></span>
 
                 <span
                     class="dot"
-                    onclick="showSlide(1)">
-                </span>
+                    onclick="showSlide(1)"
+                ></span>
 
                 <span
                     class="dot"
-                    onclick="showSlide(2)">
-                </span>
+                    onclick="showSlide(2)"
+                ></span>
 
                 <span
                     class="dot"
-                    onclick="showSlide(3)">
-                </span>
+                    onclick="showSlide(3)"
+                ></span>
 
             </div>
 
@@ -127,8 +132,8 @@
                     beautiful beaches and unforgettable experiences.
                 </p>
 
-                <a href="destinations.html">
-                    Explore Destinations
+                <a href="#booking">
+                    Book This Trip
                 </a>
 
             </div>
@@ -258,176 +263,206 @@
 
 
 
-                <form
-                    class="booking-form"
-                    action="https://api.web3forms.com/submit"
-                    method="POST"
-                >
+                <!-- IMAGE + FORM -->
 
-                    <!-- WEB3FORMS -->
-
-                    <input
-                        type="hidden"
-                        name="access_key"
-                        value="2c71d219-2541-4f13-8700-e2879fcfc269"
-                    >
-
-                    <input
-                        type="hidden"
-                        name="subject"
-                        value="New Travel Trails Booking Request"
-                    >
-
-                    <input
-                        type="hidden"
-                        name="from_name"
-                        value="Travel Trails Website"
-                    >
+                <div class="booking-content">
 
 
-                    <div class="form-group">
+                    <!-- SRI LANKA IMAGE -->
 
-                        <label for="destination">
-                            Destination
-                        </label>
+                    <div class="booking-image">
 
-                        <select
-                            id="destination"
-                            name="destination"
-                            required
+                        <img
+                            src="images/sri-lanka-booking.JPG"
+                            alt="Beautiful Sri Lanka landscape"
                         >
-
-                            <option value="">
-                                Select a destination
-                            </option>
-
-                            <option value="ella">
-                                Ella
-                            </option>
-
-                            <option value="sigiriya">
-                                Sigiriya
-                            </option>
-
-                            <option value="galle">
-                                Galle
-                            </option>
-
-                            <option value="mirissa">
-                                Mirissa
-                            </option>
-
-                            <option value="nuwara-eliya">
-                                Nuwara Eliya
-                            </option>
-
-                            <option value="yala">
-                                Yala
-                            </option>
-
-                        </select>
 
                     </div>
 
 
 
-                    <div class="form-group">
+                    <!-- BOOKING FORM -->
 
-                        <label for="travellers">
-                            Number of Travellers
-                        </label>
+                    <form
+                        class="booking-form"
+                        action="https://api.web3forms.com/submit"
+                        method="POST"
+                    >
 
                         <input
-                            type="number"
-                            id="travellers"
-                            name="travellers"
-                            min="1"
-                            placeholder="Number of travellers"
-                            required
+                            type="hidden"
+                            name="access_key"
+                            value="2c71d219-2541-4f13-8700-e2879fcfc269"
                         >
-
-                    </div>
-
-
-
-                    <div class="form-group">
-
-                        <label for="date">
-                            Preferred Date
-                        </label>
 
                         <input
-                            type="date"
-                            id="date"
-                            name="date"
-                            required
+                            type="hidden"
+                            name="subject"
+                            value="New Travel Trails Booking Request"
                         >
 
-                    </div>
-
-
-
-                    <div class="form-group">
-
-                        <label for="duration">
-                            Trip Duration
-                        </label>
-
-                        <select
-                            id="duration"
-                            name="duration"
-                            required
+                        <input
+                            type="hidden"
+                            name="from_name"
+                            value="Travel Trails Website"
                         >
 
-                            <option value="">
-                                Select duration
-                            </option>
 
-                            <option value="1-3">
-                                1–3 days
-                            </option>
+                        <!-- NAME -->
 
-                            <option value="4-7">
-                                4–7 days
-                            </option>
+                        <div class="form-group">
 
-                            <option value="8-14">
-                                8–14 days
-                            </option>
+                            <label for="name">
+                                Name
+                            </label>
 
-                            <option value="15+">
-                                15+ days
-                            </option>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your name"
+                                required
+                            >
 
-                        </select>
-
-                    </div>
+                        </div>
 
 
 
-                    <div class="form-group">
+                        <!-- EMAIL -->
 
-                        <label for="trip-message">
-                            Additional Information
-                        </label>
+                        <div class="form-group">
 
-                        <textarea
-                            id="trip-message"
-                            name="trip-message"
-                            rows="4"
-                            placeholder="Tell us about your trip..."
-                        ></textarea>
+                            <label for="email">
+                                Email
+                            </label>
 
-                    </div>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Your email"
+                                required
+                            >
 
-
-
-                    <button type="submit">
-                        Book Your Trip
-                    </button>
+                        </div>
 
 
-                </form>
+
+                        <!-- TRAVELLERS -->
+
+                        <div class="form-group">
+
+                            <label for="travellers">
+                                Number of Travellers
+                            </label>
+
+                            <input
+                                type="number"
+                                id="travellers"
+                                name="travellers"
+                                min="1"
+                                placeholder="Number of travellers"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- DATE -->
+
+                        <div class="form-group">
+
+                            <label for="date">
+                                Preferred Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required
+                            >
+
+                        </div>
+
+
+
+                        <!-- DURATION -->
+
+                        <div class="form-group">
+
+                            <label for="duration">
+                                Trip Duration
+                            </label>
+
+                            <select
+                                id="duration"
+                                name="duration"
+                                required
+                            >
+
+                                <option value="">
+                                    Select duration
+                                </option>
+
+                                <option value="1-3">
+                                    1–3 days
+                                </option>
+
+                                <option value="4-7">
+                                    4–7 days
+                                </option>
+
+                                <option value="8-14">
+                                    8–14 days
+                                </option>
+
+                                <option value="15+">
+                                    15+ days
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <!-- MESSAGE -->
+
+                        <div class="form-group">
+
+                            <label for="trip-message">
+                                Additional Information
+                            </label>
+
+                            <textarea
+                                id="trip-message"
+                                name="message"
+                                rows="4"
+                                placeholder="Tell us about your trip..."
+                            ></textarea>
+
+                        </div>
+
+
+
+                        <!-- HONEYPOT -->
+
+                        <input
+                            type="checkbox"
+                            name="botcheck"
+                            style="display:none"
+                        >
+
+
+                        <button type="submit">
+                            Book Your Trip
+                        </button>
+
+                    </form>
+
+                </div>
 
             </div>
 
@@ -453,7 +488,6 @@
                 </p>
 
 
-
                 <details>
 
                     <summary>
@@ -469,7 +503,6 @@
                     </p>
 
                 </details>
-
 
 
                 <details>
@@ -488,7 +521,6 @@
                 </details>
 
 
-
                 <details>
 
                     <summary>
@@ -504,7 +536,6 @@
                 </details>
 
 
-
                 <details>
 
                     <summary>
@@ -518,7 +549,6 @@
                     </p>
 
                 </details>
-
 
 
                 <details>
@@ -550,37 +580,35 @@
 
     <footer class="site-footer">
 
-
         <div class="footer-container">
 
 
-            <!-- COLUMN 1: TRAVEL TRAILS -->
+            <!-- LOGO -->
 
-            <div class="footer-column footer-brand">
+            <div class="footer-column footer-about">
 
                 <img
                     src="images/travel-trails-logo2.png"
-                    alt="Travel Trails logo"
+                    alt="Travel Trails"
                     class="footer-logo"
                 >
 
-
                 <p>
-                    Discover the beauty of Sri Lanka through
-                    unforgettable destinations, culture and experiences.
+                    Discover Sri Lanka through unforgettable
+                    destinations, culture and experiences.
                 </p>
 
             </div>
 
 
 
-            <!-- COLUMN 2: EXPLORE -->
+            <!-- EXPLORE -->
 
-            <div class="footer-column footer-links">
+            <div class="footer-column">
 
-                <h3>
+                <h4>
                     Explore
-                </h3>
+                </h4>
 
                 <a href="index.html">
                     Home
@@ -598,13 +626,13 @@
 
 
 
-            <!-- COLUMN 3: PLAN YOUR TRIP -->
+            <!-- PLAN YOUR TRIP -->
 
-            <div class="footer-column footer-links">
+            <div class="footer-column">
 
-                <h3>
+                <h4>
                     Plan Your Trip
-                </h3>
+                </h4>
 
                 <a href="#booking">
                     Book Your Trip
@@ -622,111 +650,31 @@
 
 
 
-            <!-- COLUMN 4: LEGAL -->
+            <!-- LEGAL -->
 
-            <div class="footer-column footer-legal">
+            <div class="footer-column">
 
-                <h3>
+                <h4>
                     Legal
-                </h3>
+                </h4>
 
+                <a
+                    href="#"
+                    onclick="openLegal('privacyPopup'); return false;"
+                >
+                    Privacy Policy
+                </a>
 
-                <!-- PRIVACY -->
+                <a href="terms.html">
+                    Terms &amp; Conditions
+                </a>
 
-                <div class="footer-legal-item">
-
-                    <button
-                        type="button"
-                        onclick="toggleLegal('privacy')"
-                    >
-                        Privacy Policy
-                    </button>
-
-
-                    <div
-                        class="legal-popup"
-                        id="privacy"
-                    >
-
-                        <p>
-                            Travel Trails respects your privacy.
-                            Personal information provided through this
-                            website, such as your name or email address,
-                            is used only to respond to enquiries and
-                            assist with travel planning. We do not sell
-                            or share your personal information for
-                            unrelated marketing purposes.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- TERMS -->
-
-                <div class="footer-legal-item">
-
-                    <button
-                        type="button"
-                        onclick="toggleLegal('terms')"
-                    >
-                        Terms & Conditions
-                    </button>
-
-
-                    <div
-                        class="legal-popup"
-                        id="terms"
-                    >
-
-                        <p>
-                            By using the Travel Trails website, you agree
-                            to use the website responsibly and for lawful
-                            purposes. The information provided is for
-                            general travel planning purposes and may
-                            change over time. Travel Trails does not
-                            guarantee the availability, prices or
-                            accuracy of third-party services.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- COOKIE POLICY -->
-
-                <div class="footer-legal-item">
-
-                    <button
-                        type="button"
-                        onclick="toggleLegal('cookies')"
-                    >
-                        Cookie Policy
-                    </button>
-
-
-                    <div
-                        class="legal-popup"
-                        id="cookies"
-                    >
-
-                        <p>
-                            Travel Trails may use cookies or similar
-                            technologies to improve your browsing
-                            experience and understand how visitors use
-                            the website. You can manage or disable
-                            cookies through your browser settings.
-                            Disabling cookies may affect some website
-                            features.
-                        </p>
-
-                    </div>
-
-                </div>
+                <a
+                    href="#"
+                    onclick="openLegal('cookiePopup'); return false;"
+                >
+                    Cookie Policy
+                </a>
 
             </div>
 
@@ -740,19 +688,104 @@
         <div class="footer-bottom">
 
             <p>
-                © <span id="currentYear"></span> Travel Trails.
+                &copy;
+                <span id="currentYear"></span>
+                Travel Trails.
                 All rights reserved.
             </p>
 
         </div>
-
 
     </footer>
 
 
 
     <!-- =========================
-         WHATSAPP BUTTON
+         PRIVACY POPUP
+    ========================== -->
+
+    <div
+        class="legal-overlay"
+        id="privacyPopup"
+        onclick="closeLegalOutside(event, 'privacyPopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('privacyPopup')"
+                aria-label="Close Privacy Policy"
+            >
+                &times;
+            </button>
+
+            <h3>
+                Privacy Policy
+            </h3>
+
+            <p>
+                Travel Trails respects your privacy. Any personal
+                information provided through this website, such as
+                your name or email address, is used only to respond
+                to enquiries and assist with travel planning.
+            </p>
+
+            <p>
+                We do not sell or share your personal information
+                for unrelated marketing purposes.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         COOKIE POPUP
+    ========================== -->
+
+    <div
+        class="legal-overlay"
+        id="cookiePopup"
+        onclick="closeLegalOutside(event, 'cookiePopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('cookiePopup')"
+                aria-label="Close Cookie Policy"
+            >
+                &times;
+            </button>
+
+            <h3>
+                Cookie Policy
+            </h3>
+
+            <p>
+                Travel Trails may use cookies or similar technologies
+                to improve your browsing experience and understand
+                how visitors use the website.
+            </p>
+
+            <p>
+                You can manage or disable cookies through your browser
+                settings. Disabling cookies may affect some website
+                features.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         WHATSAPP
     ========================== -->
 
     <a
@@ -770,50 +803,6 @@
 
 
     <!-- =========================
-         COOKIE POPUP
-    ========================== -->
-
-    <div
-        class="cookie-popup"
-        id="cookiePopup"
-    >
-
-        <div class="cookie-content">
-
-            <h3>
-                We use cookies
-            </h3>
-
-            <p>
-                Travel Trails uses cookies to improve your browsing
-                experience and understand how the website is used.
-            </p>
-
-            <div class="cookie-buttons">
-
-                <button
-                    type="button"
-                    id="acceptCookies"
-                >
-                    Accept
-                </button>
-
-                <button
-                    type="button"
-                    id="declineCookies"
-                >
-                    Decline
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-
-    <!-- =========================
          JAVASCRIPT
     ========================== -->
 
@@ -823,9 +812,11 @@
            SLIDESHOW
         ========================== */
 
-        const slides = document.querySelectorAll(".slide");
+        const slides =
+            document.querySelectorAll(".slide");
 
-        const dots = document.querySelectorAll(".dot");
+        const dots =
+            document.querySelectorAll(".dot");
 
         let currentSlide = 0;
 
@@ -847,7 +838,7 @@
 
         function showNextSlide() {
 
-            let nextSlide =
+            const nextSlide =
                 (currentSlide + 1) % slides.length;
 
             showSlide(nextSlide);
@@ -860,59 +851,7 @@
 
 
         /* =========================
-           LEGAL POPUPS
-        ========================== */
-
-        function toggleLegal(id) {
-
-            const selectedPopup =
-                document.getElementById(id);
-
-            const allPopups =
-                document.querySelectorAll(".legal-popup");
-
-
-            allPopups.forEach(function(popup) {
-
-                if (popup !== selectedPopup) {
-
-                    popup.parentElement.classList.remove("active");
-
-                }
-
-            });
-
-
-            selectedPopup.parentElement.classList.toggle("active");
-
-        }
-
-
-
-        /* CLOSE LEGAL POPUPS
-           WHEN CLICKING OUTSIDE
-        */
-
-        document.addEventListener("click", function(event) {
-
-            if (!event.target.closest(".footer-legal-item")) {
-
-                document
-                    .querySelectorAll(".footer-legal-item")
-                    .forEach(function(item) {
-
-                        item.classList.remove("active");
-
-                    });
-
-            }
-
-        });
-
-
-
-        /* =========================
-           AUTOMATIC FOOTER YEAR
+           FOOTER YEAR
         ========================== */
 
         document.getElementById("currentYear").textContent =
@@ -921,52 +860,67 @@
 
 
         /* =========================
-           COOKIE POPUP
+           LEGAL POPUPS
         ========================== */
 
-        const cookiePopup =
-            document.getElementById("cookiePopup");
+        function openLegal(id) {
 
-        const acceptCookies =
-            document.getElementById("acceptCookies");
+            const popup =
+                document.getElementById(id);
 
-        const declineCookies =
-            document.getElementById("declineCookies");
+            popup.classList.add("active");
 
-
-        if (!localStorage.getItem("cookieChoice")) {
-
-            setTimeout(function() {
-
-                cookiePopup.classList.add("show");
-
-            }, 800);
+            document.body.classList.add("popup-open");
 
         }
 
 
-        acceptCookies.addEventListener("click", function() {
+        function closeLegal(id) {
 
-            localStorage.setItem(
-                "cookieChoice",
-                "accepted"
-            );
+            const popup =
+                document.getElementById(id);
 
-            cookiePopup.classList.remove("show");
+            popup.classList.remove("active");
 
-        });
+            document.body.classList.remove("popup-open");
+
+        }
 
 
-        declineCookies.addEventListener("click", function() {
+        function closeLegalOutside(event, id) {
 
-            localStorage.setItem(
-                "cookieChoice",
-                "declined"
-            );
+            if (event.target.id === id) {
 
-            cookiePopup.classList.remove("show");
+                closeLegal(id);
 
-        });
+            }
+
+        }
+
+
+        /* Close popup with Escape */
+
+        document.addEventListener(
+            "keydown",
+            function(event) {
+
+                if (event.key === "Escape") {
+
+                    const openPopup =
+                        document.querySelector(
+                            ".legal-overlay.active"
+                        );
+
+                    if (openPopup) {
+
+                        closeLegal(openPopup.id);
+
+                    }
+
+                }
+
+            }
+        );
 
     </script>
 

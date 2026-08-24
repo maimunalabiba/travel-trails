@@ -8,68 +8,211 @@
 
 <body>
 
-    <header>
+<header>
 
-        <img
-            src="images/travel-trails-logo.png"
-            alt="Travel Trails logo"
-            class="site-logo"
-        >
+    <img src="images/travel-trails-logo.png"
+         alt="Travel Trails logo"
+         class="site-logo">
 
-        <nav>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<section class="destination-detail">
+
+    <h2>Ella, Sri Lanka</h2>
+
+
+    <div class="destination-slideshow">
+
+        <img src="images/ella.JPG"
+             alt="Ella, Sri Lanka"
+             class="destination-slide active">
+
+        <img src="images/ella4.JPG"
+             alt="Ella mountains"
+             class="destination-slide">
+
+        <img src="images/ella3.JPG"
+             alt="Ella landscape"
+             class="destination-slide">
+
+
+        <div class="destination-slide-dots">
+
+            <button class="destination-slide-dot active"
+                    onclick="goToSlide(0)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(1)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(2)"></button>
+
+        </div>
+
+    </div>
+
+
+    <p>
+        Ella is a beautiful mountain town surrounded by
+        green hills, tea plantations and dramatic scenery.
+        It is one of Sri Lanka's most popular destinations
+        for nature lovers and adventure seekers.
+    </p>
+
+
+    <div class="destination-info">
+
+        <h3>More About Ella</h3>
+
+        <p>
+            Ella is known for its peaceful mountain atmosphere,
+            scenic hiking trails and spectacular views. The town
+            is also famous for its tea plantations and iconic
+            railway scenery.
+        </p>
+
+        <div class="destination-info-grid">
+
+            <div class="destination-info-box">
+                <h4>Best For</h4>
+                <p>Hiking, nature, mountains and adventure.</p>
+            </div>
+
+            <div class="destination-info-box">
+                <h4>Highlights</h4>
+                <p>Ella Rock, Nine Arch Bridge and Little Adam's Peak.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <h3>Things to Experience</h3>
+
+    <ul>
+        <li>Visit the Nine Arch Bridge</li>
+        <li>Hike Little Adam's Peak</li>
+        <li>Explore Ella Rock</li>
+        <li>Walk through the tea plantations</li>
+        <li>Enjoy panoramic mountain views</li>
+    </ul>
+
+
+    <div class="destination-navigation">
+
+        <a href="sigiriya.html" class="destination-nav-button next-button">
+            Next →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <img src="images/travel-trails-logo2.png"
+                 alt="Travel Trails logo"
+                 class="footer-logo">
+
+            <p>
+                Discover beautiful destinations and unforgettable
+                experiences across Sri Lanka with Travel Trails.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4>Explore</h4>
             <a href="index.html">Home</a>
             <a href="destinations.html">Destinations</a>
             <a href="about.html">About</a>
-        </nav>
 
-    </header>
+        </div>
 
+        <div class="footer-column">
 
-    <main>
+            <h4>Destinations</h4>
+            <a href="galle.html">Galle</a>
+            <a href="mirissa.html">Mirissa</a>
+            <a href="ella.html">Ella</a>
 
-        <section class="destination-detail">
+        </div>
 
-            <h2>Ella, Sri Lanka</h2>
+        <div class="footer-column">
 
-            <img
-                src="images/ella.JPG"
-                alt="Ella, Sri Lanka"
-                class="destination-main-image"
-            >
+            <h4>More</h4>
+            <a href="index.html#booking">Book a Trip</a>
+            <a href="terms.html">Terms & Conditions</a>
 
-            <p>
-                Ella is a beautiful mountain town surrounded by
-                lush green hills, tea plantations and breathtaking
-                landscapes. It is one of Sri Lanka's most popular
-                destinations for nature lovers and adventure seekers.
-            </p>
+        </div>
 
+    </div>
 
-            <h3>Things to Experience</h3>
+    <div class="footer-bottom">
+        <p>© 2026 Travel Trails. All rights reserved.</p>
+    </div>
 
-            <ul>
-
-                <li>Visit Nine Arch Bridge</li>
-
-                <li>Hike Little Adam's Peak</li>
-
-                <li>Explore Ella Rock</li>
-
-                <li>Visit beautiful tea plantations</li>
-
-                <li>Enjoy a scenic train journey</li>
-
-            </ul>
+</footer>
 
 
-            <a href="destinations.html" class="back-button">
-                ← Back to Destinations
-            </a>
+<script>
 
-        </section>
+let currentSlide = 0;
 
-    </main>
+const slides = document.querySelectorAll(".destination-slide");
+const dots = document.querySelectorAll(".destination-slide-dot");
+
+function showSlide(index) {
+
+    if (index >= slides.length) {
+        currentSlide = 0;
+    } else if (index < 0) {
+        currentSlide = slides.length - 1;
+    } else {
+        currentSlide = index;
+    }
+
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    slides[currentSlide].classList.add("active");
+
+    if (dots[currentSlide]) {
+        dots[currentSlide].classList.add("active");
+    }
+}
+
+function changeSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+function goToSlide(index) {
+    showSlide(index);
+}
+
+setInterval(function() {
+    changeSlide(1);
+}, 4000);
+
+</script>
 
 </body>
-
 </html>

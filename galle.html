@@ -8,68 +8,252 @@
 
 <body>
 
-    <header>
+<header>
 
-        <img
-            src="images/travel-trails-logo.png"
-            alt="Travel Trails logo"
-            class="site-logo"
-        >
+    <img
+        src="images/travel-trails-logo.png"
+        alt="Travel Trails logo"
+        class="site-logo"
+    >
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="destinations.html">Destinations</a>
-            <a href="about.html">About</a>
-        </nav>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
+    </nav>
 
-    </header>
+</header>
 
 
-    <main>
+<main>
 
-        <section class="destination-detail">
+<section class="destination-detail">
 
-            <h2>Galle, Sri Lanka</h2>
+    <h2>Galle, Sri Lanka</h2>
+
+
+    <!-- SLIDESHOW -->
+
+    <div class="destination-slideshow">
+
+        <img src="images/galle2.JPG"
+             alt="Galle"
+             class="destination-slide active">
+
+        <img src="images/galle3.JPG"
+             alt="Galle Fort"
+             class="destination-slide">
+
+        <img src="images/galle.JPG"
+             alt="Galle coastline"
+             class="destination-slide">
+
+        <div class="destination-slide-dots">
+
+            <button class="destination-slide-dot active"
+                    onclick="goToSlide(0)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(1)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(2)"></button>
+
+        </div>
+
+    </div>
+
+
+    <p>
+        Galle is a historic coastal city in southern Sri Lanka,
+        famous for its Galle Fort, colonial architecture and
+        beautiful ocean views. It is a wonderful destination
+        for history, culture and relaxing by the sea.
+    </p>
+
+
+    <div class="destination-info">
+
+        <h3>More About Galle</h3>
+
+        <p>
+            Galle combines Sri Lanka's rich history with a relaxed
+            coastal atmosphere. The UNESCO-listed Galle Fort is
+            filled with historic buildings, charming streets,
+            cafés, shops and beautiful ocean views.
+        </p>
+
+        <div class="destination-info-grid">
+
+            <div class="destination-info-box">
+                <h4>Best For</h4>
+                <p>History, culture, photography and coastal walks.</p>
+            </div>
+
+            <div class="destination-info-box">
+                <h4>Highlights</h4>
+                <p>Galle Fort, lighthouse, fort walls and old streets.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <h3>Things to Experience</h3>
+
+    <ul>
+        <li>Explore the historic Galle Fort</li>
+        <li>Walk along the fort walls</li>
+        <li>Visit the Galle Lighthouse</li>
+        <li>Explore the historic streets and shops</li>
+        <li>Enjoy the beautiful southern coastline</li>
+    </ul>
+
+
+    <!-- PREVIOUS / NEXT -->
+
+    <div class="destination-navigation">
+
+        <a href="sigiriya.html" class="destination-nav-button">
+            ← Previous
+        </a>
+
+        <a href="mirissa.html" class="destination-nav-button">
+            Next →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
 
             <img
-                src="images/galle2.JPG"
-                alt="Galle, Sri Lanka"
-                class="destination-main-image"
+                src="images/travel-trails-logo2.png"
+                alt="Travel Trails logo"
+                class="footer-logo"
             >
 
             <p>
-                Galle is a historic coastal city in southern Sri Lanka,
-                famous for its Galle Fort, colonial architecture and
-                beautiful ocean views. It is a wonderful destination
-                for history, culture and relaxing by the sea.
+                Discover beautiful destinations and unforgettable
+                experiences across Sri Lanka with Travel Trails.
             </p>
 
-
-            <h3>Things to Experience</h3>
-
-            <ul>
-
-                <li>Explore the historic Galle Fort</li>
-
-                <li>Walk along the fort walls</li>
-
-                <li>Visit the Galle Lighthouse</li>
-
-                <li>Explore the historic streets and shops</li>
-
-                <li>Enjoy the beautiful southern coastline</li>
-
-            </ul>
+        </div>
 
 
-            <a href="destinations.html" class="back-button">
-                ← Back to Destinations
-            </a>
+        <div class="footer-column">
 
-        </section>
+            <h4>Explore</h4>
 
-    </main>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Destinations</h4>
+
+            <a href="galle.html">Galle</a>
+            <a href="mirissa.html">Mirissa</a>
+            <a href="ella.html">Ella</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>More</h4>
+
+            <a href="index.html#booking">Book a Trip</a>
+            <a href="terms.html">Terms & Conditions</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Travel Trails. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".destination-slide");
+const dots = document.querySelectorAll(".destination-slide-dot");
+
+
+function showSlide(index) {
+
+    if (index >= slides.length) {
+        currentSlide = 0;
+    }
+
+    else if (index < 0) {
+        currentSlide = slides.length - 1;
+    }
+
+    else {
+        currentSlide = index;
+    }
+
+
+    slides.forEach(function(slide) {
+        slide.classList.remove("active");
+    });
+
+
+    dots.forEach(function(dot) {
+        dot.classList.remove("active");
+    });
+
+
+    slides[currentSlide].classList.add("active");
+
+    if (dots[currentSlide]) {
+        dots[currentSlide].classList.add("active");
+    }
+
+}
+
+
+function changeSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+
+function goToSlide(index) {
+    showSlide(index);
+}
+
+
+setInterval(function() {
+    changeSlide(1);
+}, 4000);
+
+</script>
 
 </body>
-
 </html>

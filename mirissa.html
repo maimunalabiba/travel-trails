@@ -8,68 +8,223 @@
 
 <body>
 
-    <header>
+<header>
 
-        <img
-            src="images/travel-trails-logo.png"
-            alt="Travel Trails logo"
-            class="site-logo"
-        >
+    <img src="images/travel-trails-logo.png"
+         alt="Travel Trails logo"
+         class="site-logo">
 
-        <nav>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<section class="destination-detail">
+
+    <h2>Mirissa, Sri Lanka</h2>
+
+
+    <div class="destination-slideshow">
+
+        <img src="images/mirissa.JPG"
+             alt="Mirissa Beach"
+             class="destination-slide active">
+
+        <img src="images/mirissa2.JPG"
+             alt="Mirissa coastline"
+             class="destination-slide">
+
+        <img src="images/mirissa3.JPG"
+             alt="Mirissa sunset"
+             class="destination-slide">
+
+        <div class="destination-slide-dots">
+
+            <button class="destination-slide-dot active"
+                    onclick="goToSlide(0)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(1)"></button>
+
+            <button class="destination-slide-dot"
+                    onclick="goToSlide(2)"></button>
+
+        </div>
+
+    </div>
+
+
+    <p>
+        Mirissa is a beautiful coastal destination in southern
+        Sri Lanka, known for its golden beaches, turquoise
+        waters and relaxed atmosphere. It is also a popular
+        place for whale watching and enjoying the ocean.
+    </p>
+
+
+    <div class="destination-info">
+
+        <h3>More About Mirissa</h3>
+
+        <p>
+            Mirissa is ideal for travellers looking for a
+            peaceful beach escape. Its beautiful coastline,
+            tropical atmosphere and ocean activities make it
+            one of southern Sri Lanka's most popular destinations.
+        </p>
+
+        <div class="destination-info-grid">
+
+            <div class="destination-info-box">
+                <h4>Best For</h4>
+                <p>Beaches, sunsets, whale watching and relaxation.</p>
+            </div>
+
+            <div class="destination-info-box">
+                <h4>Highlights</h4>
+                <p>Mirissa Beach, Parrot Rock and whale watching.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <h3>Things to Experience</h3>
+
+    <ul>
+        <li>Relax on Mirissa Beach</li>
+        <li>Go whale watching</li>
+        <li>Visit Parrot Rock</li>
+        <li>Enjoy a beautiful beach sunset</li>
+        <li>Explore the nearby coastline</li>
+    </ul>
+
+
+    <div class="destination-navigation">
+
+        <a href="galle.html" class="destination-nav-button">
+            ← Previous
+        </a>
+
+        <a href="nuwara-eliya.html" class="destination-nav-button">
+            Next →
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <img src="images/travel-trails-logo2.png"
+                 alt="Travel Trails logo"
+                 class="footer-logo">
+
+            <p>
+                Discover beautiful destinations and unforgettable
+                experiences across Sri Lanka with Travel Trails.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h4>Explore</h4>
+
             <a href="index.html">Home</a>
             <a href="destinations.html">Destinations</a>
             <a href="about.html">About</a>
-        </nav>
 
-    </header>
+        </div>
 
+        <div class="footer-column">
 
-    <main>
+            <h4>Destinations</h4>
 
-        <section class="destination-detail">
+            <a href="galle.html">Galle</a>
+            <a href="mirissa.html">Mirissa</a>
+            <a href="ella.html">Ella</a>
 
-            <h2>Mirissa, Sri Lanka</h2>
+        </div>
 
-            <img
-                src="images/mirissa.JPG"
-                alt="Mirissa, Sri Lanka"
-                class="destination-main-image"
-            >
+        <div class="footer-column">
 
-            <p>
-                Mirissa is a beautiful coastal destination in southern
-                Sri Lanka, known for its golden beaches, turquoise
-                waters and relaxed atmosphere. It is also a popular
-                place for whale watching and enjoying the ocean.
-            </p>
+            <h4>More</h4>
 
+            <a href="index.html#booking">Book a Trip</a>
+            <a href="terms.html">Terms & Conditions</a>
 
-            <h3>Things to Experience</h3>
+        </div>
 
-            <ul>
+    </div>
 
-                <li>Relax on Mirissa Beach</li>
+    <div class="footer-bottom">
 
-                <li>Go whale watching</li>
+        <p>© 2026 Travel Trails. All rights reserved.</p>
 
-                <li>Visit Parrot Rock</li>
+    </div>
 
-                <li>Enjoy a beautiful beach sunset</li>
-
-                <li>Explore the nearby coastline</li>
-
-            </ul>
+</footer>
 
 
-            <a href="destinations.html" class="back-button">
-                ← Back to Destinations
-            </a>
+<script>
 
-        </section>
+let currentSlide = 0;
 
-    </main>
+const slides = document.querySelectorAll(".destination-slide");
+const dots = document.querySelectorAll(".destination-slide-dot");
+
+
+function showSlide(index) {
+
+    if (index >= slides.length) {
+        currentSlide = 0;
+    } else if (index < 0) {
+        currentSlide = slides.length - 1;
+    } else {
+        currentSlide = index;
+    }
+
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    slides[currentSlide].classList.add("active");
+
+    if (dots[currentSlide]) {
+        dots[currentSlide].classList.add("active");
+    }
+}
+
+
+function changeSlide(direction) {
+    showSlide(currentSlide + direction);
+}
+
+
+function goToSlide(index) {
+    showSlide(index);
+}
+
+
+setInterval(function() {
+    changeSlide(1);
+}, 4000);
+
+</script>
 
 </body>
-
 </html>
