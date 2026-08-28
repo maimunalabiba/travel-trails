@@ -2812,6 +2812,11 @@ nav a:hover {
     margin-left: auto;
 }
 
+/* Keep Previous pinned left when it is the only button (e.g. Yala) */
+.destination-navigation .prev-button {
+    margin-right: auto;
+}
+
 /* =========================
    DESTINATION MOBILE FIX
 ========================= */
