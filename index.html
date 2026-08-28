@@ -16,6 +16,7 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     >
 
+    <script src="js/menu.js" defer></script>
 </head>
 
 
@@ -39,16 +40,20 @@
         </a>
 
 
-        <nav>
+        <nav id="siteNav">
 
             <a href="index.html">Home</a>
 
             <a href="destinations.html">Destinations</a>
 
             <a href="about.html">About</a>
-
         </nav>
 
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
 
