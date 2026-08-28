@@ -2841,3 +2841,239 @@ nav a:hover {
     background-color: var(--sage-green);
     transform: translateY(-2px);
 }
+
+/* =========================================================
+   FINAL MOBILE FIX FOR DESTINATION PAGES
+========================================================= */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-y: auto;
+}
+
+
+/* Destination page */
+.destination-detail {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 30px;
+}
+
+
+/* Destination slideshow */
+.destination-slideshow {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    margin: 0 auto 35px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+
+/* Slideshow images */
+.destination-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.destination-slide.active {
+    opacity: 1;
+}
+
+
+/* Destination information */
+.destination-info {
+    width: 100%;
+    margin-top: 30px;
+}
+
+.destination-info p {
+    line-height: 1.7;
+}
+
+
+/* Previous / Next buttons */
+.destination-navigation {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    gap: 15px;
+}
+
+.destination-nav-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--deep-green);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.destination-nav-button:hover {
+    background-color: var(--sage-green);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   MOBILE DESTINATION PAGES
+========================================================= */
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .destination-detail {
+        width: 100%;
+        max-width: 100%;
+        padding: 40px 20px 50px;
+    }
+
+    .destination-detail h2 {
+        font-size: 32px;
+        line-height: 1.3;
+        margin-bottom: 25px;
+    }
+
+    .destination-slideshow {
+        width: 100%;
+        height: 300px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+    }
+
+    .destination-slide {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .destination-info {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    .destination-info h3 {
+        font-size: 25px;
+    }
+
+    .destination-info p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .destination-detail p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .destination-detail h3 {
+        font-size: 24px;
+        margin-top: 30px;
+    }
+
+    .destination-detail ul {
+        font-size: 15px;
+        line-height: 1.8;
+        padding-left: 22px;
+    }
+
+    .destination-navigation {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 35px;
+    }
+
+    .destination-nav-button {
+        padding: 10px 16px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .destination-detail {
+        padding: 30px 16px 45px;
+    }
+
+    .destination-detail h2 {
+        font-size: 28px;
+        line-height: 1.3;
+        margin-bottom: 22px;
+    }
+
+    .destination-slideshow {
+        height: 240px;
+        border-radius: 10px;
+    }
+
+    .destination-info {
+        margin-top: 22px;
+    }
+
+    .destination-info h3 {
+        font-size: 22px;
+    }
+
+    .destination-info p,
+    .destination-detail p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .destination-detail h3 {
+        font-size: 22px;
+    }
+
+    .destination-detail ul {
+        font-size: 14px;
+        line-height: 1.7;
+        padding-left: 20px;
+    }
+
+    .destination-navigation {
+        width: 100%;
+        margin-top: 30px;
+        gap: 10px;
+    }
+
+    .destination-nav-button {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+}
