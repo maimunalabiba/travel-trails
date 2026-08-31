@@ -364,7 +364,10 @@
                     Legal
                 </h4>
 
-                <a href="index.html#privacy">
+                <a
+                    href="#"
+                    onclick="openLegal('privacyPopup'); return false;"
+                >
                     Privacy Policy
                 </a>
 
@@ -372,7 +375,10 @@
                     Terms &amp; Conditions
                 </a>
 
-                <a href="index.html#cookies">
+                <a
+                    href="#"
+                    onclick="openLegal('cookiePopup'); return false;"
+                >
                     Cookie Policy
                 </a>
 
@@ -396,6 +402,90 @@
         </div>
 
     </footer>
+
+
+
+    <!-- =========================
+         PRIVACY POPUP
+    ========================== -->
+
+    <div
+        class="legal-overlay"
+        id="privacyPopup"
+        onclick="closeLegalOutside(event, 'privacyPopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('privacyPopup')"
+                aria-label="Close Privacy Policy"
+            >
+                &times;
+            </button>
+
+            <h3>
+                Privacy Policy
+            </h3>
+
+            <p>
+                Travel Trails respects your privacy. Any personal
+                information provided through this website, such as
+                your name or email address, is used only to respond
+                to enquiries and assist with travel planning.
+            </p>
+
+            <p>
+                We do not sell or share your personal information
+                for unrelated marketing purposes.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         COOKIE POPUP
+    ========================== -->
+
+    <div
+        class="legal-overlay"
+        id="cookiePopup"
+        onclick="closeLegalOutside(event, 'cookiePopup')"
+    >
+
+        <div class="legal-popup">
+
+            <button
+                class="legal-close"
+                onclick="closeLegal('cookiePopup')"
+                aria-label="Close Cookie Policy"
+            >
+                &times;
+            </button>
+
+            <h3>
+                Cookie Policy
+            </h3>
+
+            <p>
+                Travel Trails may use cookies or similar technologies
+                to improve your browsing experience and understand
+                how visitors use the website.
+            </p>
+
+            <p>
+                You can manage or disable cookies through your browser
+                settings. Disabling cookies may affect some website
+                features.
+            </p>
+
+        </div>
+
+    </div>
 
 
 
@@ -433,6 +523,70 @@
 
         document.getElementById("termsYear").textContent =
             new Date().getFullYear();
+
+
+        /* =========================
+           LEGAL POPUPS
+        ========================== */
+
+        function openLegal(id) {
+
+            const popup =
+                document.getElementById(id);
+
+            popup.classList.add("active");
+
+            document.body.classList.add("popup-open");
+
+        }
+
+
+        function closeLegal(id) {
+
+            const popup =
+                document.getElementById(id);
+
+            popup.classList.remove("active");
+
+            document.body.classList.remove("popup-open");
+
+        }
+
+
+        function closeLegalOutside(event, id) {
+
+            if (event.target.id === id) {
+
+                closeLegal(id);
+
+            }
+
+        }
+
+
+        /* Close popup with Escape */
+
+        document.addEventListener(
+            "keydown",
+            function(event) {
+
+                if (event.key === "Escape") {
+
+                    const openPopup =
+                        document.querySelector(
+                            ".legal-overlay.active"
+                        );
+
+                    if (openPopup) {
+
+                        closeLegal(openPopup.id);
+
+                    }
+
+                }
+
+            }
+        );
 
     </script>
 
